@@ -1,0 +1,55 @@
+body {
+    background-image: url("../images/background.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 100vh;
+    margin: 0;
+    background-color: black;
+    font-family: Arial, sans-serif;
+    
+}
+
+header {
+    position: sticky;
+    top: 0;
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.clock-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 16px;
+}
+
+.about-me {
+    flex: 1;
+    display: grid;
+    place-content: center;
+    place-items: center;
+    gap: 16px;
+    padding: 0 16px 16px;
+}
+
+.about-me .article {
+    padding: 16px;
+    border: 1px solid white;
+    color: white;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.about-me h2 {
+    margin-top: 0;
+}
+#profile-image {
+    width: 100px;
+    height: 100px;
+}
